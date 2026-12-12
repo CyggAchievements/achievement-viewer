@@ -1,0 +1,389 @@
+{
+    "appid": "2035456122",
+    "name": "Grand Theft Auto VI",
+    "icon": "https://cms-assets.xboxservices.com/assets/d8/9f/d89fa52b-66cc-4be6-88b0-37be37171381.png?n=GTAVI_Submission_TitledHero_1920x1080_R01.png",
+    "achievements": {
+        "1": {
+            "name": "Just Like Paradise",
+            "description": "Finish the mission Gone Fishing.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/1.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/1.png",
+            "hidden": false
+        },
+        "2": {
+            "name": "Paradise Lost",
+            "description": "Finish the first chapter.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/2.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/2.png",
+            "hidden": false
+        },
+        "3": {
+            "name": "T**s Ass Drug Money",
+            "description": "Finish the second chapter.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/3.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/3.png",
+            "hidden": false
+        },
+        "4": {
+            "name": "Vice City, Baby!",
+            "description": "Finish the third chapter.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/4.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/4.png",
+            "hidden": false
+        },
+        "5": {
+            "name": "Top Of The World, Ma",
+            "description": "Finish the fourth chapter.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/5.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/5.png",
+            "hidden": false
+        },
+        "6": {
+            "name": "You Gotta Know When to Get Off",
+            "description": "Finish the last story mission.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/6.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/6.png",
+            "hidden": false
+        },
+        "7": {
+            "name": "Trust",
+            "description": "Finish Breakfast Run.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/7.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/7.png",
+            "hidden": false
+        },
+        "8": {
+            "name": "Break the Bank",
+            "description": "Pull off The Cartel Heist.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/8.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/8.png",
+            "hidden": false
+        },
+        "9": {
+            "name": "Family Matters",
+            "description": "Finish the mission Child's Play.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/9.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/9.png",
+            "hidden": false
+        },
+        "10": {
+            "name": "DWNFALL",
+            "description": "Finish the mission Headliners.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/10.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/10.png",
+            "hidden": false
+        },
+        "11": {
+            "name": "Hi-Jacked",
+            "description": "Finish the mission VCIA Takedown.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/11.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/11.png",
+            "hidden": false
+        },
+        "12": {
+            "name": "Snow Storm",
+            "description": "Finish the mission Operation Savage Glory.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/12.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/12.png",
+            "hidden": false
+        },
+        "13": {
+            "name": "A Long Road",
+            "description": "Bring total game completion to 100%.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/13.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/13.png",
+            "hidden": false
+        },
+        "14": {
+            "name": "Cunning Stunts",
+            "description": "Successfully land 250 stunts.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/14.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/14.png",
+            "hidden": false
+        },
+        "15": {
+            "name": "Master of None",
+            "description": "Do at least one of each activity type.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/15.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/15.png",
+            "hidden": false
+        },
+        "16": {
+            "name": "The Shootist",
+            "description": "Earn a gold score in all range challenges.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/16.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/16.png",
+            "hidden": false
+        },
+        "17": {
+            "name": "Top Fun",
+            "description": "Take first place in Top Fun at every drone race venue.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/17.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/17.png",
+            "hidden": false
+        },
+        "18": {
+            "name": "Earn Cash, Not Kudos",
+            "description": "Place first in 20 distinct races.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/18.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/18.png",
+            "hidden": false
+        },
+        "19": {
+            "name": "Baited My Tackle",
+            "description": "Win the fishing contest against Cal.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/19.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/19.png",
+            "hidden": false
+        },
+        "20": {
+            "name": "Stick Fiddler",
+            "description": "Win a game at an arcade machine.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/20.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/20.png",
+            "hidden": false
+        },
+        "21": {
+            "name": "Road to Rehabilitation",
+            "description": "Finish the final job in Andy's storyline.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/21.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/21.png",
+            "hidden": false
+        },
+        "22": {
+            "name": "This Was No Boat Accident",
+            "description": "Finish the final job in Kenton's storyline.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/22.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/22.png",
+            "hidden": false
+        },
+        "23": {
+            "name": "The Lone Rider",
+            "description": "Finish the final job in Billy's storyline.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/23.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/23.png",
+            "hidden": false
+        },
+        "24": {
+            "name": "Strangers & Freaks",
+            "description": "Finish eight of the Strangers & Freaks questlines.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/24.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/24.png",
+            "hidden": false
+        },
+        "25": {
+            "name": "Supply & Demand",
+            "description": "Finish the final job in Randy's storyline.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/25.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/25.png",
+            "hidden": false
+        },
+        "26": {
+            "name": "Spin On This!",
+            "description": "Finish the final job in Tyrone's storyline.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/26.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/26.png",
+            "hidden": false
+        },
+        "27": {
+            "name": "Positive Mental Attitude",
+            "description": "Visit and use every meditation site.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/27.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/27.png",
+            "hidden": false
+        },
+        "28": {
+            "name": "Fair Game",
+            "description": "Help Bret bag a rare animal.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/28.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/28.png",
+            "hidden": false
+        },
+        "29": {
+            "name": "Don't Touch My Deck",
+            "description": "Gather three full sets of collectible cards.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/29.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/29.png",
+            "hidden": false
+        },
+        "30": {
+            "name": "You WAiNKer!",
+            "description": "Check in with WAiNK at 100 spots.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/30.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/30.png",
+            "hidden": false
+        },
+        "31": {
+            "name": "One Last Thing",
+            "description": "Finish fifty challenges.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/31.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/31.png",
+            "hidden": false
+        },
+        "32": {
+            "name": "Hot Together",
+            "description": "Shake a four-star pursuit together with your partner.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/32.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/32.png",
+            "hidden": false
+        },
+        "33": {
+            "name": "Retail Therapy",
+            "description": "Hold up three shops in one streak with your partner while still wanted.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/33.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/33.png",
+            "hidden": false
+        },
+        "34": {
+            "name": "Whip It Good",
+            "description": "Find one hundred different vehicles.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/34.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/34.png",
+            "hidden": false
+        },
+        "35": {
+            "name": "Gunslinger",
+            "description": "Defeat five targets in a single Combat Focus activation.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/35.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/35.png",
+            "hidden": false
+        },
+        "36": {
+            "name": "Catch Me If You Can",
+            "description": "Make an unauthorized departure from VCIA.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/36.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/36.png",
+            "hidden": false
+        },
+        "37": {
+            "name": "Challenging Tank",
+            "description": "Secret achievement involving a Rhino.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/37.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/37.png",
+            "hidden": true
+        },
+        "38": {
+            "name": "Sneakthief",
+            "description": "Steal from a jewelry shop undetected.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/38.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/38.png",
+            "hidden": false
+        },
+        "39": {
+            "name": "Maximum Withdrawal",
+            "description": "Get away after looting five bank vaults.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/39.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/39.png",
+            "hidden": false
+        },
+        "40": {
+            "name": "A Classic Blitz Play",
+            "description": "Take the loot from an armored truck and get away.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/40.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/40.png",
+            "hidden": false
+        },
+        "41": {
+            "name": "The Goodtime State",
+            "description": "Uncover every part of Leonida.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/41.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/41.png",
+            "hidden": false
+        },
+        "42": {
+            "name": "Pest Control",
+            "description": "Hit a racket belonging to each gang.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/42.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/42.png",
+            "hidden": false
+        },
+        "43": {
+            "name": "In The Beginning…",
+            "description": "Enjoy a drink overlooking Ocean Beach.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/43.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/43.png",
+            "hidden": false
+        },
+        "44": {
+            "name": "Capital Offense",
+            "description": "Make a classic-style exit from an auto showroom.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/44.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/44.png",
+            "hidden": false
+        },
+        "45": {
+            "name": "Let's Go Bowling",
+            "description": "Secret achievement involving the bowling alley.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/45.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/45.png",
+            "hidden": true
+        },
+        "46": {
+            "name": "Personal Best",
+            "description": "Secret achievement involving a partnership.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/46.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/46.png",
+            "hidden": true
+        },
+        "47": {
+            "name": "Actions Speak Louder",
+            "description": "Make enough consequential choices.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/47.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/47.png",
+            "hidden": false
+        },
+        "48": {
+            "name": "Bad Luck, I Guess",
+            "description": "Secret achievement involving a second attempt.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/48.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/48.png",
+            "hidden": true
+        },
+        "49": {
+            "name": "The Truth Is Out There",
+            "description": "Secret achievement involving an unusual discovery.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/49.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/49.png",
+            "hidden": true
+        },
+        "50": {
+            "name": "Ten Pin",
+            "description": "Land a drive-by melee strike.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/50.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/50.png",
+            "hidden": false
+        },
+        "51": {
+            "name": "Dime on the Dollar",
+            "description": "Clean $250,000 in marked cash using contacts.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/51.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/51.png",
+            "hidden": false
+        },
+        "52": {
+            "name": "Treat Yo Self",
+            "description": "Use shops to spend a total of $100,000.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/52.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/52.png",
+            "hidden": false
+        },
+        "53": {
+            "name": "Little Boxes",
+            "description": "Purchase every garage.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/53.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/53.png",
+            "hidden": false
+        },
+        "54": {
+            "name": "On the Spot",
+            "description": "Log ten vehicles in Scooter Bros.",
+            "icon": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/54.png",
+            "icongray": "https://raw.githubusercontent.com/Sumo1433/larp-achievements-icons/main/icons/54.png",
+            "hidden": false
+        }
+    },
+    "platform": "Xbox",
+    "blacklist": [],
+    "uses_db": false,
+    "achievement_schema_source": "https://github.com/Sumo1433/SumoNoir-Achievements/blob/cc4ee66dd800cae34f7686ceaef70dd176f640d4/pack/achievements/names.en.tsv"
+}
