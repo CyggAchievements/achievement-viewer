@@ -72,7 +72,7 @@
     "15": {
         "earned": false,
         "earned_time": 0,
-        "progress": 33
+        "progress": 44
     },
     "16": {
         "earned": false,
@@ -95,9 +95,9 @@
         "progress": 100
     },
     "20": {
-        "earned": false,
-        "earned_time": 0,
-        "progress": 0
+        "earned": true,
+        "earned_time": 1797096693,
+        "progress": 100
     },
     "21": {
         "earned": false,
