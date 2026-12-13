@@ -1,5 +1,5 @@
 {
-  "last_updated": 1797197641,
+  "last_updated": 1797204848,
   "total_games": 297,
   "games": [
     {
@@ -97247,9 +97247,9 @@
           "progress": 0
         },
         "7": {
-          "earned": false,
-          "earned_time": 0,
-          "progress": 0
+          "earned": true,
+          "earned_time": 1797204687,
+          "progress": 100
         },
         "8": {
           "earned": false,
@@ -97279,7 +97279,7 @@
         "13": {
           "earned": false,
           "earned_time": 0,
-          "progress": 21
+          "progress": 22
         },
         "14": {
           "earned": false,
@@ -97369,7 +97369,7 @@
         "31": {
           "earned": false,
           "earned_time": 0,
-          "progress": 6
+          "progress": 8
         },
         "32": {
           "earned": false,
@@ -97384,7 +97384,7 @@
         "34": {
           "earned": false,
           "earned_time": 0,
-          "progress": 59
+          "progress": 60
         },
         "35": {
           "earned": false,
