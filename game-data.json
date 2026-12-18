@@ -1,5 +1,5 @@
 {
-  "last_updated": 1797630566,
+  "last_updated": 1797631466,
   "total_games": 297,
   "games": [
     {
@@ -100861,7 +100861,7 @@
         "13": {
           "earned": false,
           "earned_time": 0,
-          "progress": 28
+          "progress": 29
         },
         "14": {
           "earned": false,
@@ -100964,9 +100964,9 @@
           "progress": 0
         },
         "34": {
-          "earned": false,
-          "earned_time": 0,
-          "progress": 98
+          "earned": true,
+          "earned_time": 1797630753,
+          "progress": 100
         },
         "35": {
           "earned": false,
