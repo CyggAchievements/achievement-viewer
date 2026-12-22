@@ -105,9 +105,9 @@
         "progress": 0
     },
     "22": {
-        "earned": false,
-        "earned_time": 0,
-        "progress": 0
+        "earned": true,
+        "earned_time": 1797959885,
+        "progress": 100
     },
     "23": {
         "earned": false,
